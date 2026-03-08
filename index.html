@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mickster Vault - ETS2 PC</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background: #020617;
+            background-image: radial-gradient(circle at 50% 50%, #1e293b 0%, #020617 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #f1f5f9;
+        }
+
+        .pc-container {
+            width: 95%;
+            max-width: 480px;
+            background: rgba(15, 23, 42, 0.95);
+            border-radius: 25px;
+            padding: 35px;
+            border: 2px solid #38bdf8;
+            box-shadow: 0 0 50px rgba(56, 189, 248, 0.25);
+            text-align: center;
+            backdrop-filter: blur(20px);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 26px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+        }
+
+        .pc-banner {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(56, 189, 248, 0.4);
+        }
+
+        .info-panel {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-left: 5px solid #38bdf8;
+            text-align: left;
+        }
+
+        .info-panel div {
+            margin: 8px 0;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 22px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 15px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        /* Kitufe cha Download Setup */
+        .btn-main {
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            color: #000;
+            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
+        }
+
+        /* Kitufe cha Jinsi ya Kuseti */
+        .btn-guide {
+            background: transparent;
+            color: #38bdf8;
+            border: 2px solid #38bdf8;
+        }
+
+        .btn:hover {
+            transform: translateY(-8px);
+            filter: brightness(1.2);
+            box-shadow: 0 12px 30px rgba(56, 189, 248, 0.4);
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 12px;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pc-container">
+        <h1 class="header-title">ETS2 PC TANZANIA EDITION</h1>
+        
+        <img src="https://files.catbox.moe/nc7tua.jpg" alt="ETS2 PC" class="pc-banner">
+
+        <div class="info-panel">
+            <div>💾 <b>UKUBWA:</b> 5 GB</div>
+            <div>🖥️ <b>PLATFORM:</b> PC (Windows)</div>
+            <div>📦 <b>VERSION 1.43:</b> Full Setup included</div>
+        </div>
+
+        <div class="btn-group">
+            <a href="https://drive.usercontent.google.com/download?id=122PXsDCc2VNiYBStfocQFvFl9ikpLkJE&export=download&authuser=0" target="_blank" class="btn btn-main">📥 DOWNLOAD SETUP (5GB)</a>
+
+            <a href="https://drive.google.com/file/d/1LbUQbEo9Eq2zjAGB8IDKNRAXTYvBEOvo/preview" target="_blank" class="btn btn-guide">🎥 JINSI YA KUSETI GAME</a>
+        </div>
+
+        <div class="footer">
+            MICKSTER VAULT &copy; 2026 | PC GAMING TANZANIA
+        </div>
+    </div>
+
+</body>
+</html>
